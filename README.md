@@ -9,3 +9,7 @@ A Next.js control panel for managing BELTAH-MD WhatsApp bot instances on a dedic
 
 ## Status
 Initial repository bootstrap. Real deployments remain disabled until authentication, encrypted session storage, and the VPS agent are configured.
+
+
+## Current deployment state
+The responsive dashboard is deployed on Vercel. The VPS agent, authentication, encrypted session storage, and process monitoring are intentionally not enabled yet. The session upload control remains locked until those services are configured and tested. Do not paste live WhatsApp session credentials into the preview dashboard.
